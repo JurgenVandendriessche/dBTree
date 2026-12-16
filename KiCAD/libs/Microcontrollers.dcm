@@ -1,0 +1,7 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP TM4C129ENCPDT
+D Tiva TM4C129ENCPDT microcontroller, Cortex M4F CPU
+$ENDCMP
+#
+#End Doc Library

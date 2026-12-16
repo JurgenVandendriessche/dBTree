@@ -1,0 +1,23 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP MCP9808
+D Microchip Temperture sensor I2C
+$ENDCMP
+#
+$CMP MS5607-02BA03
+D Barometric Pressure Sensor
+$ENDCMP
+#
+$CMP SHTC3
+D Humidity Sensor +-2%
+$ENDCMP
+#
+$CMP SN74LVC1G08
+D Single AND port
+$ENDCMP
+#
+$CMP SN74LVC2G07DBVR
+D Dual buffer 1.65-5.5V
+$ENDCMP
+#
+#End Doc Library

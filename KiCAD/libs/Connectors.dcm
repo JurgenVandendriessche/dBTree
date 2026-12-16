@@ -1,0 +1,15 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP SMD_pushbutton
+D Pushbutton SMD normally open
+$ENDCMP
+#
+$CMP SODIMM_200POS_R_A_Edge_connector
+D SODIMM 200 pos SMD for daughterboard containing FPGA/MCU for swappable applications
+$ENDCMP
+#
+$CMP SODIMM_200POS_R_A_SMD
+D SODIMM 200 pos SMD for daughterboard containing FPGA/MCU for swappable applications
+$ENDCMP
+#
+#End Doc Library

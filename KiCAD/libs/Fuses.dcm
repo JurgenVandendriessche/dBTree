@@ -1,0 +1,23 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP 1000mA_2410
+D Non resettable fuse 125VADC 1000mA
+$ENDCMP
+#
+$CMP 250mA_1206
+D Non resettable fuse 125VADC 750mA
+$ENDCMP
+#
+$CMP 750mA_2410
+D Non resettable fuse 125VADC 750mA
+$ENDCMP
+#
+$CMP PTC_6V_3A_1812
+D Resetable fuse 3A hold, 5A trip @6VDC
+$ENDCMP
+#
+$CMP SF-2410FP500W-2
+D Non resettable fuse 125VADC 5A
+$ENDCMP
+#
+#End Doc Library

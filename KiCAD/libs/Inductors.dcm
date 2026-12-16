@@ -1,0 +1,27 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP Pulse_Transfo_785uH
+D PULSE XFMR 1:1 785UH
+$ENDCMP
+#
+$CMP WE-PF-SMT-Ferrite-Bead
+D Ferrite Bead 9kOhm @25MHz
+$ENDCMP
+#
+$CMP XEL6030-102MEC
+D 1uH Coildcraft inductor Ir 12A Isat 18A
+$ENDCMP
+#
+$CMP XEL6030-332MEC
+D 3.3uH Coildcraft inductor Ir 6.0A Isat 10.5A
+$ENDCMP
+#
+$CMP XEL6060-472MEC
+D 4.7uH Coildcraft inductor Ir 9.0A Isat 5.6A
+$ENDCMP
+#
+$CMP XEL6060-682MEC
+D 6.8uH Coildcraft inductor Ir 7.3A Isat 3.6A
+$ENDCMP
+#
+#End Doc Library

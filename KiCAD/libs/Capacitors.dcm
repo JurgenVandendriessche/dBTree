@@ -1,0 +1,23 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP 100uF-35V
+D WCAP-ATG5-100uF-TH-Aluminum-Electrolytic-35V-105C
+$ENDCMP
+#
+$CMP 100uF-63V
+D WCAP-ATG5-100uF-TH-Aluminum-Electrolytic-63V-105C
+$ENDCMP
+#
+$CMP 220uF-35V
+D WCAP-ATG5-220uF-TH-Aluminum-Electrolytic-35V-105C
+$ENDCMP
+#
+$CMP 220uF-63V
+D WCAP-ATG5-220uF-TH-Aluminum-Electrolytic-63V-105C
+$ENDCMP
+#
+$CMP 22uF-50V
+D Aluminum-Electrolytic-50V-105C
+$ENDCMP
+#
+#End Doc Library
